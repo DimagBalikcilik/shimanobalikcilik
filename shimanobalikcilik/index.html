@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>    
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shimano Balıkçılık Ekipmanları Kataloğu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .product-card:hover { transform: translateY(-5px); transition: all 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigasyon -->
+    <nav class="bg-blue-900 text-white p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-widest">SHIMANO PRO-SHOP</h1>
+            <ul class="flex gap-6">
+                <li><a href="#" class="hover:text-blue-300">Olta Makineleri</a></li>
+                <li><a href="#" class="hover:text-blue-300">Kamışlar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Katalog Bölümü -->
+    <section class="container mx-auto py-12 px-4">
+        <h2 class="text-3xl font-bold text-center mb-10">Öne Çıkan Ürünler</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Ürün 1: Makine -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
+                <div class="h-64 bg-gray-200 flex items-center justify-center">
+                    <!-- Buraya ürün görseli gelecek -->
+                    <span class="text-gray-400 font-medium">Olta Makinesi Görseli</span>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs text-blue-600 font-bold uppercase">Olta Makinesi</span>
+                    <h3 class="text-xl font-semibold mt-2">Shimano Stella SW C</h3>
+                    <p class="text-gray-600 mt-2 text-sm italic">Efsanevi güç ve dayanıklılık bir arada.</p>
+                    <div class="mt-4 flex justify-between items-center border-t pt-4">
+                        <span class="text-blue-900 font-bold">Detaylı İncele</span>
+                        <button class="bg-blue-900 text-white px-4 py-2 rounded-lg text-sm">Teklif Al</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ürün 2: Kamış -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
+                <div class="h-64 bg-gray-200 flex items-center justify-center">
+                    <span class="text-gray-400 font-medium">Kamış Görseli</span>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs text-green-600 font-bold uppercase">Olta Kamışı</span>
+                    <h3 class="text-xl font-semibold mt-2">Shimano Lesath DX</h3>
+                    <p class="text-gray-600 mt-2 text-sm italic">Hassasiyet ve uzak atış performansı.</p>
+                    <div class="mt-4 flex justify-between items-center border-t pt-4">
+                        <span class="text-blue-900 font-bold">Detaylı İncele</span>
+                        <button class="bg-blue-900 text-white px-4 py-2 rounded-lg text-sm">Teklif Al</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
